@@ -1,0 +1,73 @@
+{% load static %}
+<div class="container-fluid px-2 px-md-4 py-3">
+    <h1>Gestión de Comentarios</h1>
+    <hr class="mb-4">
+
+    <div class="card shadow-sm">
+        <div class="card-header d-flex justify-content-between align-items-center">
+            <h5 class="mb-0">Comentarios de Usuarios</h5>
+        </div>
+
+        <div class="card-body p-2 p-md-3">
+            <div class="table-responsive">
+                <table id="tabla-comentarios" class="table table-striped table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Usuario</th>
+                            <th>Comentario</th>
+                            <th>Rating</th>
+                            <th>Fecha</th>
+                            <th>Estado</th>
+                            <th class="text-center">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for c in comentarios %}
+                        <tr id="comentario-row-{{ c.id }}">
+                            <td>
+                                {% if c.usuario.imagen %}
+                                    <img src="{{ c.usuario.imagen.url }}" class="rounded-circle me-2" width="40" height="40" style="object-fit:cover;">
+                                {% else %}
+                                    <i class="fas fa-user-circle fa-2x me-2 text-secondary"></i>
+                                {% endif %}
+                                {{ c.usuario.get_full_name|default:c.usuario.username }}
+                            </td>
+                            <td style="max-width: 280px;">{{ c.comentario|truncatechars:80 }}</td>
+                            <td>
+                                {% for i in "12345" %}
+                                    {% if forloop.counter <= c.rating %}
+                                        <i class="fas fa-star text-warning"></i>
+                                    {% else %}
+                                        <i class="far fa-star text-warning"></i>
+                                    {% endif %}
+                                {% endfor %}
+                            </td>
+                            <td>{{ c.fecha|date:"d/m/Y H:i" }}</td>
+                            <td>
+                                <span class="badge {% if c.aprobado %}bg-success{% else %}bg-secondary{% endif %}">
+                                    {{ c.aprobado|yesno:"Aprobado,Pendiente" }}
+                                </span>
+                            </td>
+                            <td class="text-center">
+                                <div class="form-check form-switch d-inline-block">
+                                    <input class="form-check-input" type="checkbox" role="switch"
+                                           id="switch-{{ c.id }}" 
+                                           onchange="toggleAprobacion({{ c.id }})"
+                                           {% if c.aprobado %}checked{% endif %}>
+                                </div>
+                                <button class="btn btn-sm btn-danger ms-2" onclick="eliminarComentarioAdmin({{ c.id }})">
+                                    Eliminar
+                                </button>
+                            </td>
+                        </tr>
+                        {% empty %}
+                        <tr>
+                            <td colspan="6" class="text-center">No hay comentarios registrados.</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

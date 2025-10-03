@@ -1,0 +1,95 @@
+{% load static %}
+<div class="container-fluid px-2 px-md-4 py-3">
+  <h1>Gestión de Galería</h1>
+  <hr class="mb-4">
+
+  <div class="card shadow-sm">
+    <div class="card-header d-flex justify-content-between align-items-center">
+      <h5 class="mb-0">Imágenes</h5>
+      <button class="btn btn-sm btn-primary" onclick="mostrarFormularioImagen()">Agregar Imagen</button>
+    </div>
+
+    <div class="card-body p-2 p-md-3">
+      <div class="table-responsive">
+<table id="tabla-galeria" class="table table-striped table-hover align-middle mb-0">
+  <thead class="table-light">
+    <tr>
+      <th>Título</th>
+      <th>Imagen</th>
+      <th>Fecha</th>
+      <th class="text-center" style="min-width:140px;">Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for i in imagenes %}
+    <tr id="imagen-row-{{ i.id }}">
+      <td>{{ i.titulo }}</td>
+      <td><img src="{{ i.imagen.url }}" alt="{{ i.titulo }}" width="80"></td>
+      <td>{{ i.fecha|date:"d/m/Y H:i" }}</td>
+      <td class="text-center">
+        <button class="btn btn-sm btn-warning me-1" onclick="editarImagen({{ i.id }}, '{{ i.titulo }}')">Editar</button>
+        <button class="btn btn-sm btn-danger" onclick="eliminarImagen({{ i.id }}, '{{ i.titulo }}')">Eliminar</button>
+      </td>
+    </tr>
+    {% empty %}
+    <tr>
+      <td colspan="4" class="text-center">No hay imágenes registradas.</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid px-2 px-md-4 py-3">
+  <h1>Gestión de Experiencias</h1>
+  <hr class="mb-4">
+
+  <div class="card shadow-sm">
+    <div class="card-header d-flex justify-content-between align-items-center">
+      <h5 class="mb-0">Videos</h5>
+      <button class="btn btn-sm btn-primary" onclick="mostrarFormularioExperiencia()">Agregar Video</button>
+    </div>
+
+    <div class="card-body p-2 p-md-3">
+      <div class="table-responsive">
+        <table id="tabla-experiencias" class="table table-striped table-hover align-middle mb-0">
+          <thead class="table-light">
+            <tr>
+              <th>Título</th>
+              <th>Preview</th>
+              <th>Fecha</th>
+              <th class="text-center" style="min-width:140px;">Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for exp in experiencias %}
+            <tr id="exp-row-{{ exp.id }}">
+              <td>{{ exp.titulo }}</td>
+              <td>
+                <video width="120" controls>
+                  <source src="{{ exp.video.url }}" type="video/mp4">
+                  Tu navegador no soporta video.
+                </video>
+              </td>
+              <td>{{ exp.fecha|date:"d/m/Y H:i" }}</td>
+              <td class="text-center">
+                <button class="btn btn-sm btn-warning me-1" onclick="editarExperiencia({{ exp.id }}, '{{ exp.titulo }}')">Editar</button>
+                <button class="btn btn-sm btn-danger" onclick="eliminarExperiencia({{ exp.id }}, '{{ exp.titulo }}')">Eliminar</button>
+              </td>
+            </tr>
+            {% empty %}
+            <tr>
+              <td colspan="4" class="text-center">No hay videos registrados.</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>

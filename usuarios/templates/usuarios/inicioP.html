@@ -1,0 +1,455 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JSoft Group MX</title>
+    <link rel="icon" href="content_page_2025/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'css/inicioP.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+<body onload="bloquearInteracciones()">
+<div id="loader">
+  <div class="loader-circle">
+    <span class="brand-loader">
+      <span class="brand-primary">Jsoft</span>
+      <span class="brand-accent">Group</span>
+    </span>
+  </div>
+  <h2>Cargando...</h2>
+</div>
+<nav class="navbar">
+<a href="#inicio" class="navbar-brand text-decoration-none d-flex align-items-center">
+  <span class="brand-text">
+    <span class="brand-primary">Jsoft</span>
+    <span class="brand-accent">Group</span>
+  </span>
+</a>
+  <span class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></span>
+  <ul id="menuList">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#capacitacion">Capacitación</a></li>
+    <li><a href="#galeria">Galería</a></li>
+    <li><a href="#gestion">Gestión</a></li>
+    <li><a href="#vacantes">Vacantes</a></li>
+    <li><a href="#experiencias">Experiencias</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+    <li><a href="javascript:void(0);" id="themeToggle"><i class="fas fa-moon"></i></a></li>
+  </ul>
+</nav>
+<section id="inicio">
+  <h2>Bienvenido a</h2>
+    <span class="brand-text">
+    <span class="brand-primary">Jsoft</span>
+    <span class="brand-accent">Group</span>
+  </span>
+  <p>Soluciones tecnológicas y capacitación para tu futuro</p>
+  <a href="#vacantes" class="btn-main">Postúlate Ahora</a>
+</section>
+<section id="nosotros">
+  <h2 class="pfblock-title">Acerca de Nosotros</h2>
+  <div class="pfblock-line"></div>
+  <p class="pfblock-subtitle">Más de 20 años ofreciendo soluciones de TI, capacitación y reclutamiento.</p>
+  <div class="about-box">
+    <p>
+      <strong>JSoft Group MX</strong> es una empresa que ofrece soluciones de tecnología de la información 
+      y procesos de capacitación, enfocadas en satisfacer las necesidades de desarrollo, implantación y soporte 
+      de su empresa o proyecto.
+    </p>
+    <p>
+      Nuestra fortaleza es la <strong>selección de capital humano altamente calificado</strong>, 
+      así como la constante capacitación con las tecnologías más utilizadas en el desarrollo de software productivo.
+    </p>
+    <p>
+      Con más de <strong>20 años de trayectoria empresarial</strong> y una amplia cartera de profesionales 
+      actualmente colaborando en las empresas más importantes del país, demostramos nuestro éxito y la 
+      <strong>alta calidad en la selección de recursos humanos</strong>, que son el verdadero impulso de 
+      evolución para tu negocio.
+    </p>
+  </div>
+  <div class="cards-grid">
+    <div class="card-modern">
+      <i class="fas fa-bullseye icon-red"></i>
+      <h3>Misión</h3>
+      <p>
+        Colaborar en el ámbito empresarial, incorporando nuestros procesos y servicios para ser reconocidos como 
+        una empresa líder en el mercado mexicano, proporcionando resultados que permitan un crecimiento sostenido 
+        a largo plazo.
+      </p>
+    </div>
+    <div class="card-modern">
+      <i class="fas fa-lightbulb icon-blue"></i>
+      <h3>Visión</h3>
+      <p>
+        Impulsar la excelencia de profesionales confiables, a través de la capacitación, soluciones y servicios 
+        de TI de mayor demanda en el desarrollo de aplicaciones informáticas que garanticen productividad y eficiencia.
+      </p>
+    </div>
+    <div class="card-modern">
+      <i class="fas fa-handshake icon-red"></i>
+      <h3>Valores</h3>
+      <p>
+        Nuestros valores están integrados al aspecto laboral y a la calidad de servicios que otorgamos: 
+        <strong>Compromiso</strong>, <strong>Trabajo en Equipo</strong>, <strong>Responsabilidad</strong>, 
+        <strong>Calidad</strong> y <strong>Resultados</strong>.
+      </p>
+    </div>
+    <div class="card-modern">
+      <i class="fas fa-certificate icon-blue"></i>
+      <h3>Política de Calidad</h3>
+      <p>
+        Ofrecer servicios de Desarrollo de Aplicaciones de Software, Consultoría e Infraestructura de TI, 
+        apoyados en más de 20 años de experiencia y personal altamente capacitado. 
+        Comprometidos con la satisfacción de nuestros clientes mediante la calidad, cumplimiento en tiempo y forma, 
+        y con la mejora continua para crear relaciones de largo plazo como socios de negocio.
+      </p>
+    </div>
+  </div>
+</section>
+<section id="servicios">
+  <h2 class="pfblock-title">Servicios</h2>
+  <div class="pfblock-line"></div>
+  <p class="pfblock-subtitle">
+    Actualmente nos destacamos por otorgar servicios de calidad que integran tecnologías 
+    para el crecimiento y evolución de los procesos de las empresas.
+  </p>
+  <div class="services-grid">
+    <div class="service-card" style="background-image:url('content_page_2025/assets/images/item-1.webp')">
+      <div class="overlay">
+        <h3>Reclutamiento y <span>Selección</span></h3>
+        <p>Capital humano calificado para garantizar el desarrollo de tu proyecto.</p>
+      </div>
+    </div>
+    <div class="service-card" style="background-image:url('content_page_2025/assets/images/item-2.webp')">
+      <div class="overlay">
+        <h3>Capacitación <span>Empresarial</span></h3>
+        <p>Capacitación de personal en informática y sistemas.</p>
+      </div>
+    </div>
+    <div class="service-card" style="background-image:url('content_page_2025/assets/images/item-3.webp')">
+      <div class="overlay">
+        <h3>Bolsa de <span>Empleo</span></h3>
+        <p>Aplica en nuestras vacantes en portales y universidades.</p>
+      </div>
+    </div>
+    <div class="service-card" style="background-image:url('content_page_2025/assets/images/item-4.webp')">
+      <div class="overlay">
+        <h3>Gestión <span>Empresarial</span></h3>
+        <p>Colocación de profesionales en áreas de alto crecimiento.</p>
+      </div>
+    </div>
+    <div class="service-card" style="background-image:url('content_page_2025/assets/images/item-5.webp')">
+      <div class="overlay">
+        <h3>Desarrollo de <span>Software</span></h3>
+        <p>Diseño de ERP’s para gestión administrativa.</p>
+      </div>
+    </div>
+    <div class="service-card" style="background-image:url('content_page_2025/assets/images/item-6.webp')">
+      <div class="overlay">
+        <h3>Redes y <span>Soporte</span></h3>
+        <p>Cableado estructurado, soporte a servidores y telecomunicaciones.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="capacitacion">
+  <h2 class="pfblock-title">Capacitaciones Empresariales</h2>
+  <div class="pfblock-line"></div>
+  <p class="pfblock-subtitle">
+    Hoy en día es indispensable mantenernos actualizados en las tecnologías de mayor demanda. 
+    Están a tu disposición, te invitamos a integrarte y ser parte de este cambio profesional.
+  </p>
+  <div class="training-grid">
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"><span>Java</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"><span>C#</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"><span>Spring Boot</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"><span>Spring</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg"><span>Hibernate</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg"><span>Oracle</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"><span>SQL Server</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-plain.svg"><span>Struts</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg"><span>Maven</span></div>
+    <div class="tech-card"><img src="https://img.icons8.com/ios/452/api-settings.png"><span>REST</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"><span>Docker</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"><span>GitHub</span></div>
+    <div class="tech-card"><img src="https://junit.org/junit5/assets/img/junit5-logo.png"><span>JUnit</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg"><span>Angular</span></div>
+    <div class="tech-card"><img src="https://static-00.iconduck.com/assets.00/swagger-icon-1024x1024-2qhy2p6m.png"><span>Swagger</span></div>
+    <div class="tech-card"><img src="https://spring.io/img/projects/spring-tool.svg"><span>Spring Tool Suite</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg"><span>Visual Studio</span></div>
+    <div class="tech-card"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968768.png"><span>Scrum</span></div>
+    <div class="tech-card"><img src="https://avatars.githubusercontent.com/u/19592058?s=200&v=4"><span>Netflix Eureka</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg"><span>Eclipse</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/soap/soap-original.svg"><span>SOAP</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg"><span>Apache</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"><span>JSON</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"><span>NodeJS</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"><span>HTML</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"><span>CSS</span></div>
+    <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"><span>GlassFish</span></div>
+  </div>
+  <div class="training-slider">
+    <div class="slider-track">
+      <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"><span>Java</span></div>
+      <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"><span>C#</span></div>
+      <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"><span>Spring Boot</span></div>
+      <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg"><span>Hibernate</span></div>
+      <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"><span>Docker</span></div>
+      <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"><span>GitHub</span></div>
+      <div class="tech-card"><img src="https://junit.org/junit5/assets/img/junit5-logo.png"><span>JUnit</span></div>
+      <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg"><span>Angular</span></div>
+      <div class="tech-card"><img src="https://static-00.iconduck.com/assets.00/swagger-icon-1024x1024-2qhy2p6m.png"><span>Swagger</span></div>
+      <div class="tech-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"><span>NodeJS</span></div>
+    </div>
+  </div>
+</section>
+<section id="galeria">
+  <h2 class="pfblock-title">Galería</h2>
+  <div class="pfblock-line"></div>
+  <p class="pfblock-subtitle">Momentos destacados.</p>
+
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      {% for img in imagenes %}
+        <div class="swiper-slide">
+          <img src="{{ img.imagen.url }}" alt="{{ img.titulo }}" onclick="abrirLightbox('{{ img.imagen.url }}', '{{ img.titulo }}')">
+          <p>{{ img.titulo }}</p>
+        </div>
+      {% empty %}
+        <div class="swiper-slide">
+          <p>No hay imágenes aún.</p>
+        </div>
+      {% endfor %}
+    </div>
+
+    <!-- Botones -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <!-- Paginación -->
+    <div class="swiper-pagination"></div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" onclick="cerrarLightbox()">
+  <span class="cerrar">&times;</span>
+  <img id="lightbox-img" src="">
+  <p id="lightbox-caption"></p>
+</div>
+
+
+<section id="gestion">
+  <h2 class="pfblock-title">Gestión Empresarial</h2>
+  <div class="pfblock-line"></div>
+  <p class="pfblock-subtitle">
+    Te presentamos algunas empresas donde se incorporan posteriormente a la capacitación empresarial.
+  </p>
+  <div class="logos-slider">
+    <div class="logos-track">
+      <img src="https://cdn.worldvectorlogo.com/logos/bbva-2.svg" alt="BBVA">
+      <img src="https://cdn.worldvectorlogo.com/logos/banamex-1.svg" alt="Citibanamex">
+      <img src="https://cdn.worldvectorlogo.com/logos/inbursa.svg" alt="Inbursa">
+      <img src="https://cdn.worldvectorlogo.com/logos/telcel-logo-1.svg" alt="Telcel">
+      <img src="https://cdn.worldvectorlogo.com/logos/italika.svg" alt="Italika">
+      <img src="https://www.gnp.com.mx/content/dam/pp/mx/es/header/logo-gnp.svg" alt="GNP Seguros">
+      <img src="https://netasystems.com.mx/static/img/neta-systems-logo.png" alt="Neta">
+      <img src="https://d31dn7nfpuwjnm.cloudfront.net/images/valoraciones/0044/0626/cuenta-basica-azteca-requisitos-caracteristicas-comisiones.png?1621973107" alt="Banco Azteca">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAABI1BMVEX///////0GIFv//v8AAE8AAEgAAEUAAE3///sAAFAAAEoAAD8AAET9//8AAEEAAEsAAFUFIVoHH1wAADwHIFkABVQAAFegorQAGVjDxNGrq6vc4Obu7u8AF1kFIF8ACVIAEFXc3N3Q0NGYmJqPj5EAADgAE1nGxsjz8/Tn5+m8vL6hoaMAG1wAD1kAF1sAAC4AACaysrS2ucnR1uAADU6qq7tqdI8rPGiDiqVfaYrp7fQyO20AADOhpLUhLmYkNGiFhYd4eHvBv9NBUnoAI1aMjap1gJibnbaYpbKut8vS2d9faY5ydZPLz+BXYYuKj6JCUHoSLF1ARnwtNWBjcJBJUm+hqcQAAB12h5k7SG9ZZH0nMHFMUoKDjZwlNnJLW4dqamy0LdaIAAAVz0lEQVR4nO1ce1vbuNIfy7fYiZ1YccAmiXMDYudCl5hACA2khSWUW9ge2Pd0L+1+/0/xzigJpT3dPT3QPmz28e8PiGVJ0WhGc5FGAUiQIEGCBAkSJEiQIEGCBAkSJEiQIEGCBAkSJEiQIEGCBAkSJEiQIEGCBAkSJEiQIEGCBAkSJEjwbJAsyXruMXxfSLIkPfcYvi8k+IcTCBC+rj/3EL4HLME4WoGnWlavXAGkqESSU888sG8ECyVz2OsNJRlOde4GnY2iBMXB8e4V/FMolGBg67o9Act2XPfEKf8CfrpbLts/PvfQvhFSMFEZ5yzT8xXO3E7gboLNTgLupOPnHtvTkJLR+EkSLjk1YAjuDE2HBY7Lj/yc6+Bz9RQFOIU1llTBWmAJVZIKVSKQuS+gyxwk1pj0DSTVPSl/ACgWAZZV4yD/pOF0sDqEtCNIzMB5foeVzSPwFSc4YZ3KWbGcMTP95x7pY4H+y5t8pVpIn19UicDqJUjF2+D9BFfm0eZJx+H6VZozFmij5x7qI4EcTBNlgVYqr3hMCR54pOGRqShGdFEm6Q0yS7sOJxWi0DH6sLq3twrFs1EJS/sHR6sAcd8HyIn1ybTic4/1cbDgVEgnL6yK5zcbhoH2YWAzlr2lAgmqXFCYGT7rQB8NCVYFD5n+BhWqJdsB8RPyLAh4uiSqnFIF1wueeaSPgYRqBmCYdgLX4QpAJIOvcTSB2aLmMMdR4+Je+iBO7aCclu2iP+rL5Kwu0XpEL3t4Nuidm0bFUKLehpYfhOiyOW4GNJLMzDDvdrx8MTxdMa7PD7WcofkgW0sUHUsw2ahUVDbsn72Bou0Ejtm7zHlcHYBvG3ran3a545QvReWjLQeJt4vzGGQ5IMUbHIWx/BM9TAsonpt7cHZ0QMZ9uLpahMsdxjvo06Qs8E2XB6xTnaJz88zD/nrIsFsWSoZkT5ruoFH0DmavRpu/hGQylAANpfBm+iu4Vh3H+4Bi+pyD/h9x1BGe2koPBbZo08pDo3g9QX3TqR5ShYt0zt6PL46xyOAO63B0w5coXrQWPDSbaNpjX7PzA5hmPXXUN0+CNIxUxcfyOO2VjTswXcdx2MYVSMtEYZwnAj0HLmzFvIAI5e/GY5v7JbuqXhfzTmcDq/2EapVnzouasVnVzrDVkqxDtGqS0KVVxRj2FJfzrHBqprqnTuD8cgI9IyDVCQqaRq73IZxcTid+aWl4KM02moar036KdKbDytdwqfHi5GYyNwhcV97hv4MO63TQkUtBzdWN9O2y8JBUaTg93BsRsb8X0NZVT/0MLzv4Bh3QaW7fsvp96E1KxXxlR73E6lG64wSBsvvcA/9KoKyVsgXuGR6ahShTdjrp2qTC0SUtZl5elGyuUjx4oSlaOJxOX1OT0y4uSDfIL4sHnoIb0qS8u4vK4/ydeXQFw/yKuguDnSB9lWYKmcGNjlNBSgdm/rAIv3YC2rcxes899K+DnLJmkS9TF3v4KWk4wtGPzKoKfb4b7/Zhp8PRHRgYnJVz8BZt/onDDf95R/61kKxSRlDo2hbs5/PvhhKEvZDMeX867E3DMN3VesWOMgDQOUdt6vfR6Hccnn3uoX8lMK7ICnPPD+Eid8LLW2gdjXwM8cGFFadz/4pNJ4cCihYeMhhRBSicx4rrVfPxknhtqRSMMuikuOnXYLPgxDHjS495b8EoG7tX6QKH/Y1qGCmqeg63auA4ZijBm9+OdovLYi3INVm1FcN+A1beocDpalAJyvtgetU7GO0PfT8E2PWC8h1YN7qRryPX/T7Ksbwk0ZOEAMv3yS7edPkJN6G0uaFE6GJ7xdU+9NPGDVLYDbw7FNUB1Qv31IqR/3lZPG/awJDAn+LYU+GepisxOjIRhPTuOmee3pSd/0Pbr5haceipO0qM1qXKMP7X4iXhocCxWd3JHCOlsTh9seAuY+Mn1XEPfdu+BmSxb8E7tJtcQ09AaKbysvg0hNNcB2P43ADlrnlUuR7CSMcoHl22DbsPsQ8fVH0PdZI40DD914pQvfzouYf9laBlaGLEh0bcgFQz47ndrLW64gQmvhxGVCVCDWTiAhSegXoe64JCWpdLAQwswnQHDT7n+RButhyX5fqhpqRHxUPj38jHwylsOI59jqxG5lWRmT95tDeuLolLI2CeoJvJXAPgBP/zyipYvXMIPKb6GCaao37anlr91fOBmvmAKijSc+WCfbpMiRqDXAdZqEwlOK2gY6bNuKN33Er/bivw9jAAGSp6JT8Rp/zhEPq7g3i5dqKu7UpFu8YPqfemoZ3Cj/vTEE7Vij0c2VvaCMm68VwWiKSFvbSmUFRhpZaHQvS+4tWzYnF6eSZDr1+DHcPLKSH0VksYYeyLTUQb/TVm9GGoucwJtDM67n7ucf+vmNqVqqHTydkoh6HDyhSgeEWBf48p1+EJZ8xFhXorDqhcG5bp1GIGXxxulxl+vPUoGeM361BT9HPo5Tuse9LTPFZBPVrgIotBj5ePwustztAmZtAqrKKOcYzRfvWk45iw53HUQr5/0BlYMnRnFKpLSOGh5wQB5xj9peSysZnbsdA5cxwjdju4AguLw/uBOGR09SWU0tsy4yxwVHGEPdmdhKDRboweX1YCxtPnEgx3y87vodd1Ai/jLx19qE0zLoa/3t3wF8PYDUnDnOYY33QgdDRjYwpSUa2i73o43FU29pYxO0qGfj5XMA7jzCbjXWNIUnib3zgoIbP8XhEJ/okFtOc9FdWXMHdYTsGwP/LhncedwC3/ggYdKIwisxf3ehaUTFyVHcYKYFFy0XOP99GY7SxyrqLY3ujBBFlpvc3klIwfZQJ0yl2uoyZ67lE+HqhNbEfsndrQy3gs0N8BfKhyHrB0MRu4DiqZ46WmEEkU9s7Z2kNNyt0gUPqROABn1dORiqq2k79KLcsO1JeQSoFPJ8Cefe4rDuWZlK99IxBJKL/CJG2oik9XFJ57nE9DL6tmdq7gjYmGnjN+EGucci/L+6iNrpbRSnwBIod0aLvcdd3cFKpuB30dsyd4t8RK9B4ShrtkKW51DDA6eghxvrrpabciA/UfccMEFQkSiNHtYENLH0Uir/bu0qckLxmWz87/BVJgnZdguU3DX0OmNWf9E6Tyz/BPpm2BfzQDEyT4/pCf4h3/efKvjPi0xJKw9qdl39W8oGqQ55laFrof1mwM+H/+CccjCeKtlIRGHZ9TRA1Vnd05pEuGKToVnu32WjK9RxqwuqhnpbAAI2C0lhLlqcxumaZEsEwuAYLqzr4dSadvBFmUC2Bfcuopt4osMTTL7/V8Swx49s2zIkqdSEnWfff0QvrC9IdRPFy0fXA0ISj8WBOnQqhajP99yo1KPRj2w2ZfOL55Sn44OiDy6qGtKDkl7/0ods1owvp7G4ZuKBs3PuV4XdkrhrpxA4KVYOYKhW63YIitexzm6YuMmf333D1DGg5XuqKCRs++jg+FbkGZirbw5iZvYse2hl4dFG16WagWutTPJFftrnS7Wgy/5rB9V7zL5XK69vLl5eMplKGnmps5Vc3oW50dTVwEgSJXtipmRqmwLf0aBx1zlTuO8obkTAr3cypzHa0sKMQVpTDuuCtz5qJ8X+gVl/Nu5jc62K//msYwg6uFCb2KjlSvomc0o8LKKofaTxnacM3p1+jaSmddNeBM24qh4zI9nVFpn1XRMplq0Dl8JHm07CY2y97042HR361wLrZtz21mHPavhnGfldnOASVQxDuBy9PDuUF/owTqPO7D2mrnMGDm1QPhOq265dvFQ5RzmB4L7sYZvnMy8odDf1IIXEpALWaYs/OzyI6mwx7dMWiPzuHdCYrtqOAoryEMT7vlg8cRiCtY6mtBdjI7uIYO80gShxozBrN759Jd161ckgC+7TgMv2fGJ7C5Ms+GTcG0ksOR7Vw+yCTp5VjuDBY8PegEdkhfENlscx9myd6D8skGUTVRMOJaLL3Lsv6G1k3HM+kKMVFI55I9Y/ORUoorf6g53m+02UdZQBdeZUopMmXWgZl+lIBxJva097cc94QS1YA0SLBlzEeVglx3FwqMmw946BtMH8F8BuDAZemQhPiIB6ol1HQK+gX2q5isrQ7T+7O2UaZzBKT5gk6alNrqnMLIrpw9kkLKRw+yMfZp0VJfrSg9sGLTLZzhgMjHxJEYrHqK/0+r3MPl5M9GfehuzSmUrkwcxbTwSWLla51OLeYzAG95YKKRkHoKK6xiQYoEtm5u7oqrRb7KaLuR6u5XM7G4OXSwckjMn1GIerSae2TWJnZiO2zz/rm38SKWaBFppfsySz3hBjL2dOUaeetkh8KiHZXvl/5uVQUY5vnW9ceOfcWlzL2ZPYNjjylE1E3HsYcL62798HLOl+NygKKD0xFrJMMPjNGch0/wByTU5UF38LHACunWMne6DyQuYMweSjDI3lgmZ1tHIsX7Bimcf7HdpfyDPY/ZH6cFKazMJQ9rf/BwjlKyleeM3VdJQSg6sKCoOq5KqZu/lbXwE7s35+GTPJ7VCs99vKRLF7MhzDO290BrXJcdHSdysHKEWjNghVvSO8ebCwp7ihKjCekrlI7xgMIH3V57qJdSOJuMdt/msBY/oGHBacWp3tI5jzaBb07hoMr0jyKeopUZZxlq+oean+tNqvkeUPEynulThld1QeGBZ9DuhWxzl93LE1LIj46PP1xfX+//cnvE6PoeakQH2X3/XfODDPSYLL1zgmb+YNP9bFPn6RRKcLn5kELxpb4yu0X/kULH9FFKK++RgFuDCdV6jFaSNizQsmzOpPyizLV48TsYSCGr5hRd17OmqnSY4CEqmup/UkjoK8y78/XMFVif+J/fhIcVx/goTuRH4uiYd/1ASi+2BE1EIWm5sstzIdwVjilD0UJjyPcHgx9/nNyW6V7TfG8bKdy87RPeoA/6jpP1RB7yB5l7lvVgFg8Z2+qWr/HbP6HmW/BwpLDK9P5ZkDVMB2iVPvb63mMZIB4eUmgRKswtv4N9dZ9iCgtWgs6KkjVN1Sg7wcJGEoUPJu4DrUNJutId9sD5euiSx2mHOepQmKdvSmGKGMYP4V78/R56V5rrqItzBuzcdL1jQWEZKIiJVYfrg9PcL0CbwL7qvft9ilgdXaNN6M17Il06Ej9IQDHWjaAwZaEKU8P7L8cI455CuN1ipKhS8mc8PHmqlEqQOXHMIgV3Eu3eZhQ05Ptlx2jhiCgwFHOAahEtfjc3azNRXKfyvrqPWimFXtD9/QK03Ft3c96/zpLXJs0n6T13FJrFG8+l9LdZjAjX+gtrfi4s0UrEjqzPBjeqcFTjT8mjwsk7LZyUb8hFI0MRq+4hae0ArR2GoikK4PbLaMwkchkN0SaF5oM5bIsolNCyqJS3Jvw7hbF8aUYVKhVldC/p7zkzyVnzlROeDVMoCVTL4Fp4T+Eq6oPP8xaplCvNJ92sRQLCjOMaF9QfjuesskVG4K7KcnQZkrqObaaJJIprLzMfjVzFaMgjCnGSyfWaUzLYcSqT2ce+wSs/338NUpgJaYm92+TeUTjbNi5ix+H92f608p/XaSRSY8jDp1CIawOu0typHvVwfYS9I8/ZokTCiufkjik6Gk6zzByI5X+zqQ5nbaSixpwtYbu5ENL5KCOTeTuzjz0j2PloGALG1YgM39D0As9cxX6sq/0tjk7QgkLk1s5Hh2GBaZVXvsGPhlxRoKlkNNvWO54tfMXhTznH0zMFJVPdspFAOZoeIePMD2dFoetWdRcpjAZdl3Wq+31R1kPTygKvO4hg9MEIHKa8XSW1UhycUPKscUrLbHho8KBgm5qtl11xfQ/IVTx7R0eq+of+A35h6VsDhSX74ak0SlJ4qim5nW5hRdd2Z7sYuMYNXalWqjn7LiYpPP/BVgkv5pL0QXt5Df4L1TRNI/9SFO3ldVXXTe1lD2xbU7O6ab+g4fZeqlo2a2bTu4JhZwVNr3rVipm+8RcBZPiDZmqmqmrpBxkpcuqHNHoM2I36RApl8rn80XQw7fvW3I8nb6M5mv4+fTOEWaxTnGO2sSSF/hCjvEWh6Ge4eLKk6OELefEQzs7gIO7/OBiMaFnMbB8StahSlD5uXC1K4+JTL/ShFv1oZmc/GURh26Jo9uMQqYV9ns0x7SvOFCLc/wTdYmjSzKTddyk9GLMkf6I25HmFRRkp5PvXi6+UvtH9b9qf/HQTzxLbvJ+qsS+aXvm/1vi8gfz5LvGXWy1VxnSCBN8V0oN8kZQ0v7f2p3W//O6v2izwfDnu0p8+LCdKzQig1gwhrEEpgqhZg1q9XirV6+iVNcVWE36qAb2URcW6jC8iKsYmEFFzESFhkxDkOjWk0lqIr6OSPGsq6ogWNTnE/kGUSPU6dUHPtWbpr4b5eETj2prcatfHpeiPqN4Kx7UmtJu1sFR/BfVGbYzeJYy3YR2gMQbYXqtvwyuordfW6/CqWWoArOOrdTG45lp9HGEHRGETe4lqbWjV4Y8SjJG0Vy3AFlEbK9ca9fVZSepVbW0N1lq1Ur1dq30fCrepXxx7vVVqjFstaDTqsNZohFS4HkJtDV+vN5oNKLWbSBSI2u0IkLhxo9mGWgt7aMwobEJtOxy3kRSojxvjCBtjm/VGHfvcjtZlGK8317AylmPzWQmSDdv4fdF6O/o+FOIg68g0aNSidglntST/Ae2aJEcyfnOL3iBJ8rhBZK9Do45iNkZu0bsxjNs4I40GNCIS02YrbNfDdXGxVPCwhHNRkxvNdZSLcXu9icS8WiMersnb2zhBVCLXxrBWk+VQrq1/Hwqh2dgGeRtnudSCel1aw0/NdrtG846TSwTCGoTb+Ae2SzK9XpOh1WhRcamFL/C5tdZGLtbabZS9tTaKLi5laJVQzFvYNy6+Gj7LKI4QtWA7jNZw4mYl7fZ2iBPWxvn9Xjz8DKTBJfiCCpXuHa3Ha1f5vzT/26WOfTbWhfs9d58/t3Zy6++WWlRrCoVPyr8mC4MhCoTtgDqpdlyS4UzX11G+6/KshqhL1kSminKzPu+rHklkZ/Dzd9KZ/yvQUqDai6J1VOKNNuqIZqNOBVB/VcOFU6NFMw7xGZcWrs1XWE00aa9j3Tpakxr+R0NTb63juq5tk90ovcLl14j+Jj+NLQxAO4rGpGfbrfHM5qE2WEdtOVftJTSUCLIo4/bavEl7e0yf0PCNZ6/WwzHxFSlso3IN1xt/Ex62tlHKkMIGKv/1EK399nZYJ1s2bo/RUTkXqn1m6YmMVxj+zWu0X2FjaY0sQSi/KkVoDVpoelp1GS1GXS6VXj0vZfdooaVolkpr6HO0QkBmtZCbrRAXIC6yuWpvCW8tapKz0w7nNciuNMmOUtOovRbOmtYjdNDCFlqTvwkPH+BPVOCfa8Yvvfmb6dGvweOjpgQJEiRIkCBBggQJEiRIkCBBggQJEiRIkCBBggQJEiRIkCBBggQJEiRIkCBBggQJEiRIkCBBggQJHoH/B7DTU666y35KAAAAAElFTkSuQmCC" alt="CONACYT">
+      <img src="https://cdn.worldvectorlogo.com/logos/hsbc-logo-2018-.svg" alt="HSBC">
+      <img src="data:image/png;base64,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" alt="La Comer">
+      <img src="data:image/png;base64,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" alt="ACI Group">
+      <img src="https://cdn.worldvectorlogo.com/logos/liverpool.svg" alt="Liverpool">
+      <img src="https://cdn.worldvectorlogo.com/logos/scotiabank-5.svg" alt="Scotiabank">
+    </div>
+  </div>
+</section>
+<section id="vacantes">
+  <h2 class="pfblock-title">Vacantes</h2>
+  <div class="pfblock-line"></div>
+  <p class="pfblock-subtitle">Oportunidades laborales para tu crecimiento.</p>
+  <div class="vacantes-buttons">
+    <button id="vacantesBtn" class="btn-main">
+      Vacantes JSoft
+    </button>
+    <a href="https://mx.computrabajo.com/empresas/ofertas-de-trabajo-de-consultoria-y-entrenamiento-de-puebla-B4953AF2350EEEF4" target="_blank" class="btn-main secondary">
+      Computrabajo
+    </a>
+    <a href="https://www.empleo.gob.mx/" target="_blank" class="btn-main secondary">
+      Portal del Empleo
+    </a>
+  </div>
+</section>
+<section id="experiencias">
+  <h2 class="pfblock-title">Experiencias</h2>
+  <div class="pfblock-line"></div>
+  <p class="pfblock-subtitle">Testimonios de profesionales capacitados con nosotros.</p>
+
+<!-- 🎥 Videos -->
+<div class="video-container">
+  {% if videos %}
+    <!-- Reproductor principal -->
+    <div class="main-video">
+      <video id="mainPlayer" controls width="500" height="280">
+        <source src="{{ videos.0.video.url }}" type="video/mp4">
+        Tu navegador no soporta video.
+      </video>
+      <h4 id="videoTitle">{{ videos.0.titulo }}</h4>
+    </div>
+
+    <!-- Lista de videos -->
+    <div class="video-sidebar">
+      {% for v in videos %}
+        <div class="video-item {% if forloop.first %}active{% endif %}" 
+             onclick="loadVideo('{{ v.video.url }}', '{{ v.titulo }}', this)">
+          <i class="fas fa-play-circle play-icon"></i>
+          <div class="video-title">{{ v.titulo }}</div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p>No hay videos disponibles.</p>
+  {% endif %}
+</div>
+
+
+  <h4 class="comentarios-title">Comentarios de Usuarios</h4>
+<div class="comentarios-list">
+  {% for c in comentarios %}
+    <div class="comentario">
+      <div class="comentario-header">
+        {% if c.usuario.imagen %}
+          <img src="{{ c.usuario.imagen.url }}" alt="{{ c.usuario.username }}" class="comentario-avatar">
+        {% else %}
+          <img src="{% static 'img/default-user.png' %}" alt="Usuario" class="comentario-avatar">
+        {% endif %}
+        <div>
+          <strong>{{ c.usuario.get_full_name|default:c.usuario.username }}</strong><br>
+          <small>{{ c.fecha|date:"d M Y" }}</small>
+        </div>
+      </div>
+
+      <div class="stars">
+        {% for i in "12345" %}
+          {% if forloop.counter <= c.rating %}
+            <i class="fas fa-star"></i>
+          {% else %}
+            <i class="far fa-star"></i>
+          {% endif %}
+        {% endfor %}
+      </div>
+
+      <p class="comentario-texto">{{ c.comentario }}</p>
+    </div>
+  {% empty %}
+    <p>Aún no hay comentarios aprobados.</p>
+  {% endfor %}
+</div>
+
+
+  <div class="comentarios-google">
+    <!-- Elfsight Google Reviews -->
+    <script src="https://elfsightcdn.com/platform.js" async></script>
+    <div class="elfsight-app-c8660d11-0645-4c5c-98d6-3a91d03d0470" data-elfsight-app-lazy></div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="footer-content">
+    <h2 class="navbar-brand mb-0 h1 text-center m-0 flex-grow-1">
+      <span style="color: blue;">Jsoft</span><span style="color: red;"> Group</span>
+    </h2>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/JSoftGroupPuebla/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://api.whatsapp.com/message/5MJJWGQCOXCAE1" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=contacto@jsoftpuebla.com" target="_blank">
+  <i class="fas fa-envelope"></i>
+</a>
+
+    </div>
+    <div class="footer-container">
+      <div class="footer-contacto" id="contacto">
+        <h3>Contacto</h3>
+        <p><i class="fas fa-phone"></i> 22 16 25 11 06</p>
+        <p><i class="fas fa-envelope"></i> contacto@jsoftpuebla.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Puebla, México</p>
+        <p><i class="fas fa-building"></i> Calle San Miguel #17, San Diego Manzanilla,  
+          C.P. 72229, Heroica Puebla de Zaragoza, Pue.</p>
+        <p><i class="fas fa-users"></i> 222 888 85 74 <small>(Clientes)</small></p>
+        <p><i class="fas fa-user-tie"></i> 222 641 25 43 <small>(Recursos Humanos)</small></p>
+      </div>
+      <div class="footer-mapa">
+<iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.77922546544!2d-98.14190665426838!3d19.073442036196347!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cfc11c11830189%3A0x7dfaf9db77f111d0!2sJSoft%20Group%20Puebla!5e0!3m2!1ses!2smx!4v1758044734419!5m2!1ses!2smx" 
+  width="100%" 
+  height="300" 
+  style="border:0; border-radius:15px; box-shadow:0px 4px 12px rgba(0,0,0,0.5);" 
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+      </div>
+    </div>
+    <p class="footer-quote">
+      No solo lo imagines <span class="heart">❤</span>, Desarróllalo.<br>
+      <em>CEO JSoft</em>
+    </p>
+    <p class="footer-copy">
+      © 2011 - <span id="year"></span> JSoft Group MX | Todos los derechos reservados
+    </p>
+  </div>
+  <div class="footer-links">
+    <a href="https://jsoftpuebla.com/aviso_de_privacidad/" target="_blank">
+      Aviso de Privacidad
+    </a>
+  </div>
+</footer>
+<!-- Botones flotantes -->
+
+<a href="https://api.whatsapp.com/message/5MJJWGQCOXCAE1" target="_blank" class="float-btn whatsapp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+<a href="https://www.facebook.com/JSoftGroupPuebla/" target="_blank" class="float-btn facebook">
+  <i class="fab fa-facebook-f"></i>
+</a>
+
+<script>
+  window.ChatWidgetConfig = {
+    webhook: {
+      url: 'http://127.0.0.1:8000/chatbot/proxy/',  // 👉 Proxy en Django
+      route: 'general'
+    },
+    branding: {
+      // 🔹 Logo como texto con estilo
+      logo: "{% static 'img/logo_jsoft.webp' %}",
+      name: 'JSoft Group',
+      welcomeText: 'Hola 👋, ¿cómo puedo ayudarte?',
+      responseTimeText: 'Respondemos rápidamente ⚡'
+    },
+    style: {
+      primaryColor: '#004aad',     // Azul corporativo
+      secondaryColor: '#d32f2f',   // Rojo corporativo
+      position: 'left',            // 👉 Botón flotante a la izquierda
+      backgroundColor: '#ffffff',
+      fontColor: '#333333'
+    }
+    
+  };
+</script>
+<script src="https://nocodeveloper.com/chat.js"></script>
+
+<div class="scroll-up" id="scrollUp"><i class="fa fa-angle-up"></i></div>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="{% static 'js/inicioPri.js' %}"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  inicializarGaleriaSwiper(); // Inicia el slider
+});
+</script>
+</body>
+</html>
